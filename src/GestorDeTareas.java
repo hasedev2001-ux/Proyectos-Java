@@ -8,10 +8,7 @@ import java.util.Scanner;
             do {
                 //boolean opcionValida= false;
                 // Crear menu de opciones
-                System.out.println("1- Agregar tarea ");
-                System.out.println("2- Ver tareas (pendiente) ");
-                System.out.println("3- Salir ");
-
+                NuevasFunciones.menu();
                 // Pedir al usuario que ingrese una opción
                 System.out.println("-- Seleccione una  opción --");
                 int opcion = teclado.nextInt();
