@@ -10,7 +10,7 @@ import java.util.Scanner;
                 NuevasFunciones.menu();
                 // Pedir al usuario que ingrese una opción
                 System.out.println("-- Seleccione una  opción --");
-                int opcion = teclado.nextInt();
+                int opcion = NuevasFunciones.ingresarDatoInt();
                 // implementando switch para la elección de opciones.
                 switch (opcion) {
                     // Opción 1 - pedir nombre de la tarea
